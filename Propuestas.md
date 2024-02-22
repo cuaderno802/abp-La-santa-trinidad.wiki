@@ -1,8 +1,18 @@
-1:Maquina de movimiento perpetuo
+*Integrantes*
 
-2:Ppelera con materiales reciclables 
+*Davinson Restrepo rojas
 
-3:cocas reciclables para alimentar animales 
+*Juan David Pérez
 
-4:¿Cual fue la importancia que tenia la cárcel de la Bastilla y cual fue su origen? 
+*Danna Valentina Muñetón
 
+Propuestas
+Fase:
+
+1. Maquina de movimiento perpetuo
+
+1. Papelera con materiales reciclables 
+
+1. cocas reciclables para alimentar animales
+
+1. ¿Cual fue la importancia que tenia la cárcel de la Bastilla y cual fue su origen?
