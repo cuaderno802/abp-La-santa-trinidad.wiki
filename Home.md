@@ -1,4 +1,4 @@
-*Integrantes*
+***Integrantes***
 
 *Davinson Restrepo rojas
 
@@ -6,8 +6,8 @@
 
 *Danna Valentina Muñetón
 
-Propuestas
-Fase:
+**Propuestas**
+**Fase:**
 
 1. Maquina de movimiento perpetuo
 
